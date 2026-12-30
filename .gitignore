@@ -1,0 +1,25 @@
+# Secrets — never commit these
+.env
+*.env
+credentials*
+*secret*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Scraping outputs (may contain collected data)
+*.xlsx
+*.csv
+output/
+data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
