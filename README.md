@@ -1,6 +1,6 @@
 # Seller Agent Skills
 
-> **Status: private test version.** This pack is being tested locally and is not published yet. Do not redistribute it until a public release is announced.
+> **Status: public release v0.1.** Feedback and ideas are welcome — open an issue.
 
 A small pack of **Agent Skills** for small online sellers. Each skill is a plain Markdown file (`SKILL.md`) that teaches an AI coding agent — such as Claude Code or Codex — how to do one seller job well: the workflow, the questions to ask first, the exact output format, quality checks, and the guardrails to respect.
 
